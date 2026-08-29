@@ -1,0 +1,310 @@
+{
+  "summary": {
+    "approximate_root_cause_agreement": 96.7,
+    "osi_agreement": 100.0,
+    "evidence_supported_rate": 100.0,
+    "rule_checker_detection_rate": 40.0
+  },
+  "results": [
+    {
+      "case_id": "CASE-001",
+      "expected_fault": "Inter-VLAN routing or ACL investigation required",
+      "ai_root_cause": "Likely Layer 3/4 connectivity issue; routing and ACL evidence require review",
+      "match": false,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 0
+    },
+    {
+      "case_id": "CASE-002",
+      "expected_fault": "DHCP pool has no available addresses",
+      "ai_root_cause": "DHCP pool has no available addresses",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 1
+    },
+    {
+      "case_id": "CASE-003",
+      "expected_fault": "Interface administratively down",
+      "ai_root_cause": "Interface administratively down",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 1
+    },
+    {
+      "case_id": "CASE-004",
+      "expected_fault": "Access port assigned to wrong VLAN",
+      "ai_root_cause": "Access port assigned to wrong VLAN",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 0
+    },
+    {
+      "case_id": "CASE-005",
+      "expected_fault": "Required VLAN missing from trunk allowed list",
+      "ai_root_cause": "Required VLAN missing from trunk allowed list",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 0
+    },
+    {
+      "case_id": "CASE-006",
+      "expected_fault": "Incorrect default gateway",
+      "ai_root_cause": "Incorrect default gateway",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 1
+    },
+    {
+      "case_id": "CASE-007",
+      "expected_fault": "Duplicate IP address",
+      "ai_root_cause": "Duplicate IP address",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 1
+    },
+    {
+      "case_id": "CASE-008",
+      "expected_fault": "Wrong subnet mask",
+      "ai_root_cause": "Wrong subnet mask",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 0
+    },
+    {
+      "case_id": "CASE-009",
+      "expected_fault": "Missing static route",
+      "ai_root_cause": "Missing static route",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 1
+    },
+    {
+      "case_id": "CASE-010",
+      "expected_fault": "Incorrect next-hop static route",
+      "ai_root_cause": "Incorrect next-hop static route",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 0
+    },
+    {
+      "case_id": "CASE-011",
+      "expected_fault": "ACL blocks required HTTPS traffic",
+      "ai_root_cause": "ACL blocks required HTTPS traffic",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 1
+    },
+    {
+      "case_id": "CASE-012",
+      "expected_fault": "ACL applied in wrong direction",
+      "ai_root_cause": "ACL applied in wrong direction",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 0
+    },
+    {
+      "case_id": "CASE-013",
+      "expected_fault": "NAT translation missing",
+      "ai_root_cause": "NAT translation missing",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 0
+    },
+    {
+      "case_id": "CASE-014",
+      "expected_fault": "NAT inside/outside configured incorrectly",
+      "ai_root_cause": "NAT inside/outside configured incorrectly",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 0
+    },
+    {
+      "case_id": "CASE-015",
+      "expected_fault": "DNS server unreachable due to missing route",
+      "ai_root_cause": "DNS server unreachable due to missing route",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 1
+    },
+    {
+      "case_id": "CASE-016",
+      "expected_fault": "Incorrect DNS server configuration",
+      "ai_root_cause": "Incorrect DNS server configuration",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 0
+    },
+    {
+      "case_id": "CASE-017",
+      "expected_fault": "Wireless client mapped to incorrect VLAN",
+      "ai_root_cause": "Wireless client mapped to incorrect VLAN",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 0
+    },
+    {
+      "case_id": "CASE-018",
+      "expected_fault": "Guest wireless ACL does not isolate internal server",
+      "ai_root_cause": "Guest wireless ACL does not isolate internal server",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 1
+    },
+    {
+      "case_id": "CASE-019",
+      "expected_fault": "DHCP pool exhausted",
+      "ai_root_cause": "DHCP pool exhausted",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 0
+    },
+    {
+      "case_id": "CASE-020",
+      "expected_fault": "Native VLAN mismatch on trunk",
+      "ai_root_cause": "Native VLAN mismatch on trunk",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 0
+    },
+    {
+      "case_id": "CASE-021",
+      "expected_fault": "VLAN 200 is missing",
+      "ai_root_cause": "VLAN 200 is missing",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 1
+    },
+    {
+      "case_id": "CASE-022",
+      "expected_fault": "DHCP relay helper address missing",
+      "ai_root_cause": "DHCP relay helper address missing",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 0
+    },
+    {
+      "case_id": "CASE-023",
+      "expected_fault": "OSPF neighbor adjacency missing",
+      "ai_root_cause": "OSPF neighbor adjacency missing",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 0
+    },
+    {
+      "case_id": "CASE-024",
+      "expected_fault": "RIP network statement missing",
+      "ai_root_cause": "RIP network statement missing",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 1
+    },
+    {
+      "case_id": "CASE-025",
+      "expected_fault": "Port security shutdown",
+      "ai_root_cause": "Port security shutdown",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 0
+    },
+    {
+      "case_id": "CASE-026",
+      "expected_fault": "Duplex mismatch",
+      "ai_root_cause": "Duplex mismatch",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 0
+    },
+    {
+      "case_id": "CASE-027",
+      "expected_fault": "DHCP default gateway option incorrect",
+      "ai_root_cause": "DHCP default gateway option incorrect",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 1
+    },
+    {
+      "case_id": "CASE-028",
+      "expected_fault": "Overly broad static route shadows intended route",
+      "ai_root_cause": "Overly broad static route shadows intended route",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 0
+    },
+    {
+      "case_id": "CASE-029",
+      "expected_fault": "Trunk negotiation/mode mismatch",
+      "ai_root_cause": "Trunk negotiation/mode mismatch",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 0
+    },
+    {
+      "case_id": "CASE-030",
+      "expected_fault": "ACL implicit deny blocks ICMP monitoring",
+      "ai_root_cause": "ACL implicit deny blocks ICMP monitoring",
+      "match": true,
+      "comparison_method": "normalized keyword overlap",
+      "osi_match": true,
+      "evidence_supported": true,
+      "rule_findings": 1
+    }
+  ]
+}

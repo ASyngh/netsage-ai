@@ -1,0 +1,7 @@
+[
+  {"Case":"CASE-006","AI Diagnosis":"DHCP failure","Human Correction":"Incorrect default gateway","Why AI Was Wrong":"Lease evidence was mistaken for connectivity evidence.","Lesson":"Verify endpoint gateway before blaming DHCP."},
+  {"Case":"CASE-011","AI Diagnosis":"Routing failure","Human Correction":"ACL blocking traffic","Why AI Was Wrong":"The explicit ACL deny entry was underweighted.","Lesson":"Prioritize direct ACL evidence."},
+  {"Case":"CASE-004","AI Diagnosis":"DNS failure","Human Correction":"Incorrect VLAN","Why AI Was Wrong":"Name-resolution symptoms hid the port assignment evidence.","Lesson":"Confirm Layer 2 membership first."},
+  {"Case":"CASE-003","AI Diagnosis":"NAT issue","Human Correction":"Interface shutdown","Why AI Was Wrong":"The interface state was decisive and should have been prioritized.","Lesson":"Check physical and administrative state early."},
+  {"Case":"CASE-009","AI Diagnosis":"Trunk issue","Human Correction":"Missing route","Why AI Was Wrong":"The routing table lacked the required prefix.","Lesson":"Use routing-table evidence for remote reachability."}
+]
