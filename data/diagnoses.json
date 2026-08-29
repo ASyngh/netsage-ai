@@ -28,5 +28,95 @@
     "evidence_supported": true,
     "human_review_required": true,
     "review_status": "PENDING"
+  },
+  {
+    "case_id": "CASE-001",
+    "root_cause": "Likely Layer 3/4 connectivity issue; routing and ACL evidence require review",
+    "confidence": 0.62,
+    "confidence_label": "Medium",
+    "osi_layer": "Layer 3",
+    "concept": "Inter-VLAN Routing",
+    "severity": "High",
+    "evidence": [
+      {
+        "source": "supplied show outputs",
+        "reference": "PC can ping its default gateway",
+        "reason": "This supplied output directly supports the diagnostic path."
+      }
+    ],
+    "next_command": "show ip route; show access-lists; show interfaces trunk",
+    "fix_steps": [
+      "Confirm the cited evidence with the recommended command.",
+      "Inspect R1/R2 routing and ACL direction before changing configuration.",
+      "Have a human reviewer approve any remediation."
+    ],
+    "verification_steps": [
+      "ping 10.10.20.10",
+      "Retest the reported connectivity path."
+    ],
+    "rule_checker_findings": [],
+    "evidence_supported": true,
+    "human_review_required": true,
+    "review_status": "PENDING"
+  },
+  {
+    "case_id": "CASE-001",
+    "root_cause": "Likely Layer 3/4 connectivity issue; routing and ACL evidence require review",
+    "confidence": 0.62,
+    "confidence_label": "Medium",
+    "osi_layer": "Layer 3",
+    "concept": "Inter-VLAN Routing",
+    "severity": "High",
+    "evidence": [
+      {
+        "source": "supplied show outputs",
+        "reference": "PC can ping its default gateway",
+        "reason": "This supplied output directly supports the diagnostic path."
+      }
+    ],
+    "next_command": "show ip route; show access-lists; show interfaces trunk",
+    "fix_steps": [
+      "Confirm the cited evidence with the recommended command.",
+      "Inspect R1/R2 routing and ACL direction before changing configuration.",
+      "Have a human reviewer approve any remediation."
+    ],
+    "verification_steps": [
+      "ping 10.10.20.10",
+      "Retest the reported connectivity path."
+    ],
+    "rule_checker_findings": [],
+    "evidence_supported": true,
+    "human_review_required": true,
+    "review_status": "PENDING"
+  },
+  {
+    "case_id": "CASE-001",
+    "root_cause": "Likely Layer 3/4 connectivity issue; routing and ACL evidence require review",
+    "confidence": 0.62,
+    "confidence_label": "Medium",
+    "osi_layer": "Layer 3",
+    "concept": "Inter-VLAN Routing",
+    "severity": "High",
+    "evidence": [
+      {
+        "source": "supplied show outputs",
+        "reference": "PC can ping its default gateway",
+        "reason": "This supplied output directly supports the diagnostic path."
+      }
+    ],
+    "next_command": "show ip route; show access-lists; show interfaces trunk",
+    "fix_steps": [
+      "Confirm the cited evidence with the recommended command.",
+      "Inspect R1/R2 routing and ACL direction before changing configuration.",
+      "Have a human reviewer approve any remediation."
+    ],
+    "verification_steps": [
+      "ping 10.10.20.10",
+      "Retest the reported connectivity path."
+    ],
+    "rule_checker_findings": [],
+    "evidence_supported": true,
+    "human_review_required": true,
+    "review_status": "PENDING"
   }
 ]
